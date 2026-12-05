@@ -1,5 +1,6 @@
 # Hi 👋, I'm El Bachir ROCHD
-<img width="6024" height="9036" alt="image" src="https://github.com/user-attachments/assets/893b1d43-e3e7-47a6-b825-c7aaae46ff21" />
+<img width="1437" height="1094" alt="image" src="https://github.com/user-attachments/assets/525df600-477b-458f-ad0f-3d71386f21e5" />
+
 
 
 ### 🩺 Medical Intern | AI & Machine Learning Enthusiast
