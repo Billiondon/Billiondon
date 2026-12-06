@@ -10,16 +10,13 @@ I'm a medical intern. I'm passionate about the intersection of **medicine, artif
 
 ### 🔬 Areas of Interest
 - Machine Learning & AI in Medicine
-- Prevenutive Medicine & Digital Health
+- Preventive Medicine & Digital Health
   Biomedical Signal Processing
 - Clinical Data Science
 - AI-assisted Diagnosis & Precision Medicine
 
 ###  Languages & Tools
-- **Python** — Machine Learning, Data Analysis & AI
-- **R** — Statistical Analysis & Data Visualization
-- **MATLAB** — Signal Processing & Computational Modeling
-- **ggplot2** — Biomedical Data Visualization
+- **Python****R****MATLAB** **ggplot2****scikitlearn****PyTorch**
 
 
 
