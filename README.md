@@ -16,7 +16,7 @@ I'm a medical intern. I'm passionate about the intersection of **medicine, artif
 - AI-assisted Diagnosis & Precision Medicine
 
 ###  Languages & Tools
-- **Python****R****MATLAB** **ggplot2****scikitlearn****PyTorch**
+- **Python** **R** **MATLAB** **ggplot2** **scikitlearn** **PyTorch**
 
 
 
