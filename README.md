@@ -16,8 +16,6 @@ I'm a medical intern. I'm passionate about the intersection of **medicine, artif
 - Clinical Data Science
 - AI-assisted Diagnosis & Precision Medicine
 
-###  Languages & Tools
-- **Python** **R** **MATLAB** **ggplot2** **scikitlearn** **PyTorch**
 
 
 
