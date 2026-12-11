@@ -1,5 +1,6 @@
 # Hi , I'm El Bachir ROCHD
-<<img width="800" height="619" alt="ezgif-48d8a31961de5bcf" src="https://github.com/user-attachments/assets/80de4a46-1078-405f-84c5-042608cfaa62" />
+<<img width="800" height="615" alt="7e248a1d-5613-4e3a-aa87-cdf49368853a" src="https://github.com/user-attachments/assets/c3bb1559-8a86-4ca2-b2a5-6106a67904e4" />
+" />
  />
 
 
